@@ -1,0 +1,22 @@
+.news {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 8px 12px;
+}
+.news h2 { margin-top: 0; color: #fff; font-size: 1.4rem }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px }
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 20px rgba(2,6,23,0.6);
+  transition: transform .18s ease, box-shadow .18s ease, border .12s ease;
+  border: 1px solid rgba(255,255,255,0.02);
+}
+.card:hover { transform: translateY(-8px); box-shadow: 0 18px 44px rgba(2,6,23,0.75); border-color: rgba(212,175,55,0.08) }
+.title { font-weight: 700; color: #fff; margin: 0 0 8px; font-family: 'Playfair Display', serif }
+.excerpt { color: #c3d4f0; font-size: 0.95rem; margin-bottom: 10px }
+.meta { font-size: 0.82rem; color: var(--muted) }
+.link { color: var(--accent-2); text-decoration: none }
+.pill { display:inline-block;padding:4px 8px;border-radius:999px;background:rgba(212,175,55,0.08);color:var(--accent);font-weight:600;font-size:0.8rem }
+.error { color: #ffb4b4 }

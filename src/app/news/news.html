@@ -1,0 +1,15 @@
+<div class="news" aria-live="polite">
+  <h2>Latest News</h2>
+  <div *ngIf="loading">Loading...</div>
+  <div *ngIf="error" class="error">{{error}}</div>
+  <div *ngIf="!loading && !error" class="grid">
+    <div *ngFor="let a of articles" class="card">
+      <div class="title">
+        <a class="link" [href]="a.url || ('https://news.ycombinator.com/item?id=' + a.objectID)" target="_blank" rel="noopener noreferrer">{{ a.title || a.story_title || 'No title' }}</a>
+      </div>
+      <div class="excerpt">{{ a.story_text ? (a.story_text | slice:0:160) : '' }}</div>
+      <div class="meta">by {{a.author}} — {{a.points || 0}} points</div>
+    </div>
+  </div>
+  <p *ngIf="!loading && articles.length === 0">No articles found.</p>
+</div>
